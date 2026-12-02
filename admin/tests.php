@@ -8,7 +8,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'delet
     $id = $_POST['id'] ?? '';
     $tests = array_values(array_filter($tests, fn($t) => ($t['id'] ?? '') !== $id));
     save_json('tests.json', $tests);
-    flash('success', 'Test o‘chirildi.');
+    flash('success', 'Test öçirildi.');
     redirect(base_url('admin/tests.php'));
 }
 
@@ -36,7 +36,7 @@ require dirname(__DIR__) . '/includes/header.php';
                 </thead>
                 <tbody>
                     <?php if (!$tests): ?>
-                        <tr><td colspan="5">Hali test yo‘q.</td></tr>
+                        <tr><td colspan="5">Hali test yöq.</td></tr>
                     <?php endif; ?>
                     <?php foreach ($tests as $t): ?>
                         <tr>
@@ -48,10 +48,10 @@ require dirname(__DIR__) . '/includes/header.php';
                                 <a href="<?= base_url('admin/test-form.php?id=' . urlencode($t['id'])) ?>">Tahrirlash</a>
                                 ·
                                 <a href="<?= base_url('pages/take-test.php?id=' . urlencode($t['id'])) ?>">Ochish</a>
-                                <form method="post" style="display:inline;margin-left:0.4rem" onsubmit="return confirm('O‘chirasizmi?')">
+                                <form method="post" style="display:inline;margin-left:0.4rem" onsubmit="return confirm('Öçirasizmi?')">
                                     <input type="hidden" name="action" value="delete">
                                     <input type="hidden" name="id" value="<?= e($t['id']) ?>">
-                                    <button class="btn btn-danger btn-sm" type="submit">O‘chirish</button>
+                                    <button class="btn btn-danger btn-sm" type="submit">Öçiriş</button>
                                 </form>
                             </td>
                         </tr>

@@ -41,17 +41,17 @@ require dirname(__DIR__) . '/includes/header.php';
             <a class="module-card" href="<?= base_url('admin/videos.php') ?>">
                 <span class="module-icon">V</span>
                 <h3>Video darsliklar</h3>
-                <p>YouTube havolasi orqali video darslik qo‘shish.</p>
+                <p>YouTube havolasi orqali video darslik qöşiş.</p>
             </a>
             <a class="module-card" href="<?= base_url('admin/test-form.php') ?>">
                 <span class="module-icon">T</span>
                 <h3>Test yaratish</h3>
-                <p>Savollar, variantlar va to‘g‘ri javobni kiritish.</p>
+                <p>Savollar, variantlar va töğri javobni kiritiş.</p>
             </a>
             <a class="module-card" href="<?= base_url('admin/users.php') ?>">
                 <span class="module-icon">U</span>
                 <h3>Foydalanuvchilar</h3>
-                <p>Talaba va adminlarni ko‘rish, o‘chirish.</p>
+                <p>Talaba va adminlarni köriş, öçiriş.</p>
             </a>
             <a class="module-card" href="<?= base_url('admin/results.php') ?>">
                 <span class="module-icon">R</span>

@@ -7,11 +7,11 @@ $users = load_json('users.json');
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'delete') {
     $id = $_POST['id'] ?? '';
     if ($id === current_user()['id']) {
-        flash('error', 'O‘zingizni o‘chira olmaysiz.');
+        flash('error', 'Özingizni öçira olmaysiz.');
     } else {
         $users = array_values(array_filter($users, fn($u) => $u['id'] !== $id));
         save_json('users.json', $users);
-        flash('success', 'Foydalanuvchi o‘chirildi.');
+        flash('success', 'Foydalanuvçi öçirildi.');
     }
     redirect(base_url('admin/users.php'));
 }
@@ -46,10 +46,10 @@ require dirname(__DIR__) . '/includes/header.php';
                             <td><?= e(format_date($u['created_at'] ?? '')) ?></td>
                             <td>
                                 <?php if ($u['id'] !== current_user()['id']): ?>
-                                    <form method="post" style="display:inline" onsubmit="return confirm('O‘chirasizmi?')">
+                                    <form method="post" style="display:inline" onsubmit="return confirm('Öçirasizmi?')">
                                         <input type="hidden" name="action" value="delete">
                                         <input type="hidden" name="id" value="<?= e($u['id']) ?>">
-                                        <button type="submit" class="btn btn-danger btn-sm">O‘chirish</button>
+                                        <button type="submit" class="btn btn-danger btn-sm">Öçiriş</button>
                                     </form>
                                 <?php else: ?>
                                     <span style="color:var(--muted)">Siz</span>

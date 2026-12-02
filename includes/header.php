@@ -25,7 +25,7 @@ $current = basename($_SERVER['PHP_SELF'] ?? '');
             baseUrl: <?= json_encode(rtrim(base_url(), '/')) ?>,
             assetUrl: <?= json_encode(rtrim(asset(''), '/')) ?>,
             lang: <?= json_encode(current_lang()) ?>,
-            shapes: {
+            şapes: {
                 cube: <?= json_encode(t('shape.cube')) ?>,
                 pyramid: <?= json_encode(t('shape.pyramid')) ?>,
                 cone: <?= json_encode(t('shape.cone')) ?>,

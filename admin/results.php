@@ -31,11 +31,11 @@ require dirname(__DIR__) . '/includes/header.php';
             </div>
             <div class="result-tile">
                 <strong><?= $avg($preScores) !== null ? $avg($preScores) . '%' : '—' ?></strong>
-                <span>O‘rtacha pretest</span>
+                <span>Örtaça pretest</span>
             </div>
             <div class="result-tile">
                 <strong><?= $avg($postScores) !== null ? $avg($postScores) . '%' : '—' ?></strong>
-                <span>O‘rtacha posttest</span>
+                <span>Örtaça posttest</span>
             </div>
             <div class="result-tile">
                 <strong>
@@ -45,12 +45,12 @@ require dirname(__DIR__) . '/includes/header.php';
                     echo ($a !== null && $b !== null) ? (($b - $a >= 0 ? '+' : '') . round($b - $a, 1) . '%') : '—';
                     ?>
                 </strong>
-                <span>O‘rtacha o‘sish</span>
+                <span>Örtaça ösiş</span>
             </div>
         </div>
 
         <?php if (empty($results)): ?>
-            <div class="empty-state">Hali natijalar yo‘q.</div>
+            <div class="empty-state">Hali natijalar yöq.</div>
         <?php else: ?>
             <div class="table-wrap">
                 <table>

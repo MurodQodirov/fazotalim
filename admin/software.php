@@ -14,19 +14,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'category' => trim($_POST['category'] ?? ''),
             'description' => trim($_POST['description'] ?? ''),
             'uses' => array_values(array_filter(array_map('trim', explode(',', $_POST['uses'] ?? '')))),
-            'level' => trim($_POST['level'] ?? 'Boshlang‘ich'),
+            'level' => trim($_POST['level'] ?? 'Boşlanğiç'),
             'resources' => [],
             'icon' => 'cad',
         ];
         save_json('software.json', $software);
-        flash('success', 'Dastur qo‘shildi.');
+        flash('success', 'Dastur qöşildi.');
         redirect(base_url('admin/software.php'));
     }
     if ($action === 'delete') {
         $id = $_POST['id'] ?? '';
         $software = array_values(array_filter($software, fn($s) => $s['id'] !== $id));
         save_json('software.json', $software);
-        flash('success', 'O‘chirildi.');
+        flash('success', 'Öçirildi.');
         redirect(base_url('admin/software.php'));
     }
 }
@@ -59,10 +59,10 @@ require dirname(__DIR__) . '/includes/header.php';
                             <td><?= e($s['vendor']) ?></td>
                             <td><?= e($s['category']) ?></td>
                             <td>
-                                <form method="post" style="display:inline" onsubmit="return confirm('O‘chirasizmi?')">
+                                <form method="post" style="display:inline" onsubmit="return confirm('Öçirasizmi?')">
                                     <input type="hidden" name="action" value="delete">
                                     <input type="hidden" name="id" value="<?= e($s['id']) ?>">
-                                    <button class="btn btn-danger btn-sm" type="submit">O‘chirish</button>
+                                    <button class="btn btn-danger btn-sm" type="submit">Öçiriş</button>
                                 </form>
                             </td>
                         </tr>
@@ -78,9 +78,9 @@ require dirname(__DIR__) . '/includes/header.php';
             <div class="form-group"><label>Vendor</label><input name="vendor"></div>
             <div class="form-group"><label>Kategoriya</label><input name="category"></div>
             <div class="form-group"><label>Tavsif</label><textarea name="description" rows="3"></textarea></div>
-            <div class="form-group"><label>Qo‘llanilishi (vergul bilan)</label><input name="uses"></div>
-            <div class="form-group"><label>Daraja</label><input name="level" value="Boshlang‘ich"></div>
-            <button class="btn btn-primary" type="submit">Qo‘shish</button>
+            <div class="form-group"><label>Qöllanilişi (vergul bilan)</label><input name="uses"></div>
+            <div class="form-group"><label>Daraja</label><input name="level" value="Boşlanğiç"></div>
+            <button class="btn btn-primary" type="submit">Qöşiş</button>
         </form>
     </div>
 </div>

@@ -1,36 +1,36 @@
 {
     "tasvirlash": {
-        "intro": "Chizma geometriyada fazoviy shakl tekislikda bir necha usul bilan tasvirlanadi. Asosiy usullar — ortogonal (Monje), aksonometrik va perspektiv tasvirlash.",
+        "intro": "Çizma geometriyada fazoviy şakl tekislikda bir neça usul bilan tasvirlanadi. Asosiy usullar — ortogonal (Monje), aksonometrik va perspektiv tasvirlaş.",
         "blocks": [
             {
                 "h": "Ortogonal proyeksiya (Monje usuli)",
-                "p": "Jism nuqtalari o‘zaro perpendikulyar tekisliklarga — gorizontal (H), frontal (V) va profil (W) — to‘g‘ri chiziqlar bilan tushiriladi. Ikki yoki uch proyeksiya birgalikda epyur deyiladi. Bu usul o‘lchamni buzmasdan chizish imkonini beradi, shuning uchun muhandislik chizmalarining asosidir."
+                "p": "Jism nuqtalari özaro perpendikulyar tekisliklarga — gorizontal (H), frontal (V) va profil (W) — töğri çiziqlar bilan tuşiriladi. Ikki yoki uç proyeksiya birgalikda epyur deyiladi. Bu usul ölçamni buzmasdan çiziş imkonini beradi, şuning uçun muhandislik çizmalarining asosidir."
             },
             {
                 "h": "Aksonometriya",
-                "p": "Jism bitta tekislikka qiya yo‘nalishda proyeksiyalanadi. Koordinata o‘qlari 120° (izometriya) yoki boshqa burchaklarda chiqadi. Shakl yaqqol ko‘rinadi, lekin ba’zi o‘lchamlar qisqaradi. Texnik eskiz va tushuntirish chizmalarida qo‘llanadi."
+                "p": "Jism bitta tekislikka qiya yönalişda proyeksiyalanadi. Koordinata öqlari 120° (izometriya) yoki boşqa burçaklarda çiqadi. Şakl yaqqol körinadi, lekin ba’zi ölçamlar qisqaradi. Texnik eskiz va tuşuntiriş çizmalarida qöllanadi."
             },
             {
                 "h": "Perspektiva",
-                "p": "Kuzatuvchi nuqtasidan chiqqan nurlar rasm tekisligi bilan kesishadi. Uzoqdagi qirralar qisqarib, uchish nuqtalariga intiladi. Arxitektura va interyer tasvirida fazoviy chuqurlik shu usulda beriladi."
+                "p": "Kuzatuvçi nuqtasidan çiqqan nurlar rasm tekisligi bilan kesişadi. Uzoqdagi qirralar qisqarib, uçiş nuqtalariga intiladi. Arxitektura va interyer tasvirida fazoviy çuqurlik şu usulda beriladi."
             }
         ],
         "steps": [
-            "Avval ortogonal epyurda o‘lcham va holatni aniqlang.",
-            "Yaqqol tasavvur uchun izometrik yoki dimetrik chizma tuzing.",
-            "Binoning ko‘rinishi kerak bo‘lsa, bir yoki ikki uchish nuqtali perspektiva qo‘llang."
+            "Avval ortogonal epyurda ölçam va holatni aniqlang.",
+            "Yaqqol tasavvur uçun izometrik yoki dimetrik çizma tuzing.",
+            "Binoning körinişi kerak bölsa, bir yoki ikki uçiş nuqtali perspektiva qöllang."
         ]
     },
     "nuqta": {
-        "intro": "Nuqta — fazodagi eng oddiy geometrik element. Uning holati uchta koordinata (x, y, z) va shunga mos uchta proyeksiya orqali beriladi.",
+        "intro": "Nuqta — fazodagi eng oddiy geometrik element. Uning holati uçta koordinata (x, y, z) va şunga mos uçta proyeksiya orqali beriladi.",
         "blocks": [
             {
                 "h": "Proyeksiya tekisliklari",
-                "p": "H — gorizontal, V — frontal, W — profil tekislik. Nuqta A ning proyeksiyalari A′ (H), A″ (V), A‴ (W) deb belgilanadi. A′ va A″ bir vertikal bog‘lovchi chiziqda, A″ va A‴ esa gorizontal bog‘lovchida yotadi."
+                "p": "H — gorizontal, V — frontal, W — profil tekislik. Nuqta A ning proyeksiyalari A′ (H), A″ (V), A‴ (W) deb belgilanadi. A′ va A″ bir vertikal boğlovçi çiziqda, A″ va A‴ esa gorizontal boğlovçida yotadi."
             },
             {
                 "h": "Koordinatalar",
-                "p": "x — kenglik (V va H da), y — chuqurlik (H va W da), z — balandlik (V va W da). Agar z = 0 bo‘lsa, nuqta H tekisligida; y = 0 bo‘lsa V da; x = 0 bo‘lsa W da yotadi."
+                "p": "x — kenglik (V va H da), y — çuqurlik (H va W da), z — balandlik (V va W da). Agar z = 0 bölsa, nuqta H tekisligida; y = 0 bölsa V da; x = 0 bölsa W da yotadi."
             }
         ],
         "formulas": [
@@ -40,21 +40,21 @@
             "A‴(0, y, z) — profil proyeksiya"
         ],
         "steps": [
-            "x masofani o‘qqa qo‘ying va vertikal bog‘lovchi chizing.",
-            "A′ ni y, A″ ni z bo‘yicha belgilang.",
+            "x masofani öqqa qöying va vertikal boğlovçi çizing.",
+            "A′ ni y, A″ ni z böyiça belgilang.",
             "Profil proyeksiyani 45° yoy yoki koordinata yordamida toping."
         ]
     },
     "chiziq": {
-        "intro": "To‘g‘ri chiziq ikki nuqta orqali beriladi. Uning epyurdagi ko‘rinishi shu nuqtalar proyeksiyalarini tutashtirishdan hosil bo‘ladi.",
+        "intro": "Töğri çiziq ikki nuqta orqali beriladi. Uning epyurdagi körinişi şu nuqtalar proyeksiyalarini tutaştirişdan hosil böladi.",
         "blocks": [
             {
                 "h": "Umumiy holat",
-                "p": "Chiziq hech qaysi proyeksiya tekisligiga parallel emas. Uchala proyeksiya ham qisqargan kesma bo‘ladi. Haqiqiy uzunlik qo‘shimcha usul (aylantirish yoki tekislik almashtirish) bilan topiladi."
+                "p": "Çiziq heç qaysi proyeksiya tekisligiga parallel emas. Uçala proyeksiya ham qisqargan kesma böladi. Haqiqiy uzunlik qöşimça usul (aylantiriş yoki tekislik almaştiriş) bilan topiladi."
             },
             {
                 "h": "Xususiy holatlar",
-                "p": "H ga parallel (gorizontal) — z bir xil, A″B″ gorizontal. V ga parallel (frontal) — y bir xil. W ga parallel (profil) — x bir xil. Tekislikka perpendikulyar chiziq o‘sha tekislikda nuqtaga aylanadi."
+                "p": "H ga parallel (gorizontal) — z bir xil, A″B″ gorizontal. V ga parallel (frontal) — y bir xil. W ga parallel (profil) — x bir xil. Tekislikka perpendikulyar çiziq öşa tekislikda nuqtaga aylanadi."
             }
         ],
         "formulas": [
@@ -64,66 +64,66 @@
             "W ga parallel: x₁ = x₂"
         ],
         "steps": [
-            "Ikki nuqtaning uchala proyeksiyasini chizing.",
-            "A′B′, A″B″, A‴B‴ ni tutashtiring.",
-            "Holatni tekshiring: qaysi koordinata o‘zgarmas, shu tekislikka parallel."
+            "Ikki nuqtaning uçala proyeksiyasini çizing.",
+            "A′B′, A″B″, A‴B‴ ni tutaştiring.",
+            "Holatni tekşiring: qaysi koordinata özgarmas, şu tekislikka parallel."
         ]
     },
     "tekislik": {
-        "intro": "Tekislik uch nuqta, to‘g‘ri chiziq va nuqta, ikki kesishuvchi yoki parallel to‘g‘ri chiziq orqali beriladi. Epyurda izlar bilan ham tasvirlanadi.",
+        "intro": "Tekislik uç nuqta, töğri çiziq va nuqta, ikki kesişuvçi yoki parallel töğri çiziq orqali beriladi. Epyurda izlar bilan ham tasvirlanadi.",
         "blocks": [
             {
                 "h": "Izlar",
-                "p": "Tekislikning H, V, W bilan kesishish chiziqlari — gorizontal, frontal va profil izlar. Izlar o‘zaro x, y, z o‘qlarida uchrashadi. Izlar orqali tekislikning qiyaligi o‘qiladi."
+                "p": "Tekislikning H, V, W bilan kesişiş çiziqlari — gorizontal, frontal va profil izlar. Izlar özaro x, y, z öqlarida uçraşadi. Izlar orqali tekislikning qiyaligi öqiladi."
             },
             {
                 "h": "Xususiy holatdagi tekisliklar",
-                "p": "Proyeksiyalovchi tekislik bir proyeksiyada to‘g‘ri chiziq (iz) ko‘rinishida chiqadi. Darajali tekislik (H, V yoki W ga parallel) ikkita proyeksiyada haqiqiy kattalikda ko‘rinadi. Bu holat kesim va haqiqiy shaklni topishni osonlashtiradi."
+                "p": "Proyeksiyalovçi tekislik bir proyeksiyada töğri çiziq (iz) körinişida çiqadi. Darajali tekislik (H, V yoki W ga parallel) ikkita proyeksiyada haqiqiy kattalikda körinadi. Bu holat kesim va haqiqiy şaklni topişni osonlaştiradi."
             }
         ],
         "formulas": [
             "Ax + By + Cz + D = 0",
-            "H-izi: z = 0 dagi kesishish",
-            "V-izi: y = 0 dagi kesishish"
+            "H-izi: z = 0 dagi kesişiş",
+            "V-izi: y = 0 dagi kesişiş"
         ],
         "steps": [
-            "Tekislikni beruvchi elementlarni epyurga tushiring.",
-            "Zarur bo‘lsa izlarni toping.",
-            "Nuqta tekislikda yotishini bog‘lovchi chiziqlar bilan tekshiring."
+            "Tekislikni beruvçi elementlarni epyurga tuşiring.",
+            "Zarur bölsa izlarni toping.",
+            "Nuqta tekislikda yotişini boğlovçi çiziqlar bilan tekşiring."
         ]
     },
     "epyur": {
-        "intro": "Umumiy holatdagi chiziq yoki tekislikning haqiqiy o‘lchami epyurni qayta tuzish orqali topiladi. Asosiy usullar — proyeksiya tekisliklarini almashtirish, aylantirish va yoyish (tekislash).",
+        "intro": "Umumiy holatdagi çiziq yoki tekislikning haqiqiy ölçami epyurni qayta tuziş orqali topiladi. Asosiy usullar — proyeksiya tekisliklarini almaştiriş, aylantiriş va yoyiş (tekislaş).",
         "blocks": [
             {
-                "h": "Proyeksiya tekisliklarini almashtirish",
-                "p": "Yangi tekislik eskiga perpendikulyar qilib kiritiladi. Chiziq yangi tekislikka parallel bo‘lgach, proyeksiya haqiqiy uzunlikni beradi. Ikkinchi almashtirish chiziqni nuqtaga yoki tekislikni izga aylantiradi."
+                "h": "Proyeksiya tekisliklarini almaştiriş",
+                "p": "Yangi tekislik eskiga perpendikulyar qilib kiritiladi. Çiziq yangi tekislikka parallel bölgaç, proyeksiya haqiqiy uzunlikni beradi. Ikkinçi almaştiriş çiziqni nuqtaga yoki tekislikni izga aylantiradi."
             },
             {
-                "h": "Aylantirish",
-                "p": "Figura o‘q atrofida buriladi, toki u proyeksiya tekisligiga parallel bo‘lsin. O‘q odatda H yoki V ga perpendikulyar olinadi. Aylanish radiuslari epyurda yoylar bilan chiziladi."
+                "h": "Aylantiriş",
+                "p": "Figura öq atrofida buriladi, toki u proyeksiya tekisligiga parallel bölsin. Öq odatda H yoki V ga perpendikulyar olinadi. Aylaniş radiuslari epyurda yoylar bilan çiziladi."
             },
             {
-                "h": "Yoyish (tekislash)",
-                "p": "Tekislik iz atrofida burilib, proyeksiya tekisligiga yotqiziladi. Shunda tekislikdagi figura haqiqiy shaklda ko‘rinadi. Uchburchak, kesim va burchak masalalarida qo‘llanadi."
+                "h": "Yoyiş (tekislaş)",
+                "p": "Tekislik iz atrofida burilib, proyeksiya tekisligiga yotqiziladi. Şunda tekislikdagi figura haqiqiy şaklda körinadi. Uçburçak, kesim va burçak masalalarida qöllanadi."
             }
         ],
         "steps": [
-            "Qanday o‘lcham kerakligini aniqlang (uzunlik, burchak, shakl).",
-            "Almashtirish yoki aylantirishdan birini tanlang.",
-            "Yangi epyurda haqiqiy kattalikni o‘lchang va asosiy chizmaga qaytaring."
+            "Qanday ölçam kerakligini aniqlang (uzunlik, burçak, şakl).",
+            "Almaştiriş yoki aylantirişdan birini tanlang.",
+            "Yangi epyurda haqiqiy kattalikni ölçang va asosiy çizmaga qaytaring."
         ]
     },
     "egri": {
-        "intro": "Egri chiziqlar tekis (bir tekislikda) va fazoviy bo‘ladi. Chizma geometriyada aylana, ellips, parabola, giperbola va vint chizig‘i ko‘p uchraydi.",
+        "intro": "Egri çiziqlar tekis (bir tekislikda) va fazoviy böladi. Çizma geometriyada aylana, ellips, parabola, giperbola va vint çiziği köp uçraydi.",
         "blocks": [
             {
-                "h": "Tekis egri chiziqlar",
-                "p": "Aylana o‘z tekisligiga parallel proyeksiyada aylana, qiya holatda ellips beradi. Konus kesimlari — ellips, parabola, giperbola — tekislikning konus o‘qiga nisbatan holatiga bog‘liq."
+                "h": "Tekis egri çiziqlar",
+                "p": "Aylana öz tekisligiga parallel proyeksiyada aylana, qiya holatda ellips beradi. Konus kesimlari — ellips, parabola, giperbola — tekislikning konus öqiga nisbatan holatiga boğliq."
             },
             {
-                "h": "Fazoviy egri chiziqlar",
-                "p": "Silindrik vint chizig‘i silindr yasovchisi bo‘ylab bir tekis aylanma va o‘q bo‘yicha siljishdan hosil bo‘ladi. Uning H proyeksiyasi aylana, V proyeksiyasi sinusoidaga yaqin to‘lqin. Zinapoya, prujina va burg‘u shu qonuniyatga bo‘ysunadi."
+                "h": "Fazoviy egri çiziqlar",
+                "p": "Silindrik vint çiziği silindr yasovçisi böylab bir tekis aylanma va öq böyiça siljişdan hosil böladi. Uning H proyeksiyasi aylana, V proyeksiyasi sinusoidaga yaqin tölqin. Zinapoya, prujina va burğu şu qonuniyatga böysunadi."
             }
         ],
         "formulas": [
@@ -132,9 +132,9 @@
             "Vint: x = r cos t, y = r sin t, z = c t"
         ],
         "steps": [
-            "Egri chiziq tekis yoki fazoviyligini aniqlang.",
-            "Xarakterli nuqtalarni (uch, diametr, qadam) epyurga tushiring.",
-            "Oraliq nuqtalarni bog‘lab, ravon egri chizing."
+            "Egri çiziq tekis yoki fazoviyligini aniqlang.",
+            "Xarakterli nuqtalarni (uç, diametr, qadam) epyurga tuşiring.",
+            "Oraliq nuqtalarni boğlab, ravon egri çizing."
         ]
     }
 }

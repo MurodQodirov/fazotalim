@@ -1,9 +1,9 @@
 # FazoTa'lim
 
-Chizma geometriya bo‘yicha interaktiv o‘quv platforma.
+Çizma geometriya böyiça interaktiv öquv platforma.
 
 **Muallif:** Gulbahor Xojibayeva  
-**Ilmiy rahbar:** PhD, dotsent Tashimov Nurlan Erpolatovich
+**Ilmiy rahbar:** PhD, dotsent Taşimov Nurlan Erpolatovich
 
 ```bash
 php -S localhost:8080

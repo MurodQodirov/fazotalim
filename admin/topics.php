@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'order' => count($topics) + 1,
         ];
         save_json('topics.json', $topics);
-        flash('success', 'Mavzu qo‘shildi.');
+        flash('success', 'Mavzu qöşildi.');
         redirect(base_url('admin/topics.php'));
     }
 
@@ -30,7 +30,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $id = $_POST['id'] ?? '';
         $topics = array_values(array_filter($topics, fn($t) => $t['id'] !== $id));
         save_json('topics.json', $topics);
-        flash('success', 'Mavzu o‘chirildi.');
+        flash('success', 'Mavzu öçirildi.');
         redirect(base_url('admin/topics.php'));
     }
 }
@@ -52,7 +52,7 @@ require dirname(__DIR__) . '/includes/header.php';
                     <tr>
                         <th>#</th>
                         <th>Sarlavha</th>
-                        <th>Bo‘lim</th>
+                        <th>Bölim</th>
                         <th></th>
                     </tr>
                 </thead>
@@ -65,10 +65,10 @@ require dirname(__DIR__) . '/includes/header.php';
                             </td>
                             <td><?= e($t['section'] ?? '') ?></td>
                             <td>
-                                <form method="post" style="display:inline" onsubmit="return confirm('O‘chirasizmi?')">
+                                <form method="post" style="display:inline" onsubmit="return confirm('Öçirasizmi?')">
                                     <input type="hidden" name="action" value="delete">
                                     <input type="hidden" name="id" value="<?= e($t['id']) ?>">
-                                    <button type="submit" class="btn btn-danger btn-sm">O‘chirish</button>
+                                    <button type="submit" class="btn btn-danger btn-sm">Öçiriş</button>
                                 </form>
                             </td>
                         </tr>
@@ -85,11 +85,11 @@ require dirname(__DIR__) . '/includes/header.php';
                 <input type="text" name="title" required>
             </div>
             <div class="form-group">
-                <label>Bo‘lim (practice / solids / architecture)</label>
+                <label>Bölim (practice / solids / architecture)</label>
                 <input type="text" name="section" value="practice">
             </div>
             <div class="form-group">
-                <label>O‘quv maqsadi</label>
+                <label>Öquv maqsadi</label>
                 <textarea name="objective" rows="2"></textarea>
             </div>
             <div class="form-group">
@@ -112,7 +112,7 @@ require dirname(__DIR__) . '/includes/header.php';
                 <label>Solid ID (ixtiyoriy: cube, prism...)</label>
                 <input type="text" name="solid_id">
             </div>
-            <button type="submit" class="btn btn-primary">Qo‘shish</button>
+            <button type="submit" class="btn btn-primary">Qöşiş</button>
         </form>
     </div>
 </div>

@@ -3,18 +3,24 @@
         "id": "autocad",
         "name": "AutoCAD",
         "vendor": "Autodesk",
-        "category": "2D/3D chizmachilik",
-        "description": "Muhandislik va arxitektura chizmalarini yaratish uchun sanoat standarti. Ortogonal proyeksiyalar, o‘lchamlar va aniq 2D/3D chizish imkonini beradi.",
+        "category": "2D/3D çizmaçilik",
+        "description": "Muhandislik va arxitektura çizmalarini yaratiş uçun sanoat standarti. Ortogonal proyeksiyalar, ölçamlar va aniq 2D/3D çiziş imkonini beradi.",
         "uses": [
-            "Texnik chizmalar",
+            "Texnik çizmalar",
             "Reja va fasadlar",
-            "Detallashtirish",
-            "DWG formatida almashish"
+            "Detallaştiriş",
+            "DWG formatida almaşiş"
         ],
-        "level": "Boshlang‘ich — Professional",
+        "level": "Boşlanğiç — Professional",
         "resources": [
-            {"title": "Autodesk AutoCAD o‘quv markazi", "url": "https://www.autodesk.com/learn"},
-            {"title": "AutoCAD YouTube rasmiy kanal", "url": "https://www.youtube.com/user/AutoCAD"}
+            {
+                "title": "Autodesk AutoCAD öquv markazi",
+                "url": "https://www.autodesk.com/learn"
+            },
+            {
+                "title": "AutoCAD YouTube rasmiy kanal",
+                "url": "https://www.youtube.com/user/AutoCAD"
+            }
         ],
         "icon": "cad"
     },
@@ -23,17 +29,23 @@
         "name": "Revit",
         "vendor": "Autodesk",
         "category": "BIM / Arxitektura",
-        "description": "Binolarni axborot modellashtirish (BIM) dasturi. Reja, fasad, kesim va 3D model bir-biriga bog‘langan holda ishlaydi.",
+        "description": "Binolarni axborot modellaştiriş (BIM) dasturi. Reja, fasad, kesim va 3D model bir-biriga boğlangan holda işlaydi.",
         "uses": [
-            "Bino modellashtirish",
-            "Reja–fasad–kesim avtomatik bog‘lanishi",
+            "Bino modellaştiriş",
+            "Reja–fasad–kesim avtomatik boğlanişi",
             "Loyiha hujjatlari",
             "Konstruksiya va muhandislik tizimlari"
         ],
-        "level": "O‘rta — Professional",
+        "level": "Örta — Professional",
         "resources": [
-            {"title": "Revit Learn", "url": "https://www.autodesk.com/products/revit/overview"},
-            {"title": "BIM asoslari", "url": "https://www.autodesk.com/solutions/bim"}
+            {
+                "title": "Revit Learn",
+                "url": "https://www.autodesk.com/products/revit/overview"
+            },
+            {
+                "title": "BIM asoslari",
+                "url": "https://www.autodesk.com/solutions/bim"
+            }
         ],
         "icon": "bim"
     },
@@ -41,18 +53,24 @@
         "id": "sketchup",
         "name": "SketchUp",
         "vendor": "Trimble",
-        "category": "3D modellashtirish",
-        "description": "Tez va intuitiv 3D modellashtirish. Talabalar uchun uy, xona va geometrik jismlarni yaratishni o‘rganishga qulay.",
+        "category": "3D modellaştiriş",
+        "description": "Tez va intuitiv 3D modellaştiriş. Talabalar uçun uy, xona va geometrik jismlarni yaratişni örganişga qulay.",
         "uses": [
             "Tezkor 3D eskizlar",
             "Interer va eksterier",
             "Geometrik jismlar",
             "Vizualizatsiya"
         ],
-        "level": "Boshlang‘ich",
+        "level": "Boşlanğiç",
         "resources": [
-            {"title": "SketchUp Free", "url": "https://www.sketchup.com/plans-and-pricing/sketchup-free"},
-            {"title": "SketchUp o‘quv materiallari", "url": "https://learn.sketchup.com/"}
+            {
+                "title": "SketchUp Free",
+                "url": "https://www.sketchup.com/plans-and-pricing/sketchup-free"
+            },
+            {
+                "title": "SketchUp öquv materiallari",
+                "url": "https://learn.sketchup.com/"
+            }
         ],
         "icon": "model"
     },
@@ -61,17 +79,23 @@
         "name": "Blender",
         "vendor": "Blender Foundation",
         "category": "3D / Vizualizatsiya",
-        "description": "Bepul va ochiq kodli 3D dastur. Modellashtirish, render, animatsiya. GLB/GLTF eksporti Three.js uchun qulay.",
+        "description": "Bepul va oçiq kodli 3D dastur. Modellaştiriş, render, animatsiya. GLB/GLTF eksporti Three.js uçun qulay.",
         "uses": [
-            "3D modellashtirish",
+            "3D modellaştiriş",
             "Render va materiallar",
             "Animatsiya",
             "GLTF/GLB eksport"
         ],
-        "level": "Boshlang‘ich — Professional",
+        "level": "Boşlanğiç — Professional",
         "resources": [
-            {"title": "Blender rasmiy sayt", "url": "https://www.blender.org/"},
-            {"title": "Blender o‘quv darslari", "url": "https://www.blender.org/support/tutorials/"}
+            {
+                "title": "Blender rasmiy sayt",
+                "url": "https://www.blender.org/"
+            },
+            {
+                "title": "Blender öquv darslari",
+                "url": "https://www.blender.org/support/tutorials/"
+            }
         ],
         "icon": "render"
     },
@@ -80,16 +104,19 @@
         "name": "SolidWorks",
         "vendor": "Dassault Systèmes",
         "category": "CAD / Muhandislik",
-        "description": "Parametrik 3D modellashtirish. Detallar, yig‘malar va chizmalar. Geometrik toleranslar va kesimlar bilan ishlash.",
+        "description": "Parametrik 3D modellaştiriş. Detallar, yiğmalar va çizmalar. Geometrik toleranslar va kesimlar bilan işlaş.",
         "uses": [
-            "Parametik modellashtirish",
-            "Yig‘ma konstruksiyalar",
-            "Texnik chizmalar",
+            "Parametik modellaştiriş",
+            "Yiğma konstruksiyalar",
+            "Texnik çizmalar",
             "Simulyatsiya"
         ],
-        "level": "O‘rta — Professional",
+        "level": "Örta — Professional",
         "resources": [
-            {"title": "SolidWorks o‘quv", "url": "https://www.solidworks.com/support/resource-center"}
+            {
+                "title": "SolidWorks öquv",
+                "url": "https://www.solidworks.com/support/resource-center"
+            }
         ],
         "icon": "cad"
     },
@@ -98,17 +125,23 @@
         "name": "FreeCAD",
         "vendor": "FreeCAD jamoasi",
         "category": "CAD (bepul)",
-        "description": "Bepul parametrik 3D CAD. Talabalar uchun AutoCAD/SolidWorks alternativasi sifatida foydali.",
+        "description": "Bepul parametrik 3D CAD. Talabalar uçun AutoCAD/SolidWorks alternativasi sifatida foydali.",
         "uses": [
             "Parametik 3D",
-            "Texnik chizmalar",
+            "Texnik çizmalar",
             "Arxitektura asoslari",
-            "O‘quv maqsadlari"
+            "Öquv maqsadlari"
         ],
-        "level": "Boshlang‘ich — O‘rta",
+        "level": "Boşlanğiç — Örta",
         "resources": [
-            {"title": "FreeCAD sayt", "url": "https://www.freecad.org/"},
-            {"title": "Hujjatlar", "url": "https://wiki.freecad.org/"}
+            {
+                "title": "FreeCAD sayt",
+                "url": "https://www.freecad.org/"
+            },
+            {
+                "title": "Hujjatlar",
+                "url": "https://wiki.freecad.org/"
+            }
         ],
         "icon": "cad"
     }

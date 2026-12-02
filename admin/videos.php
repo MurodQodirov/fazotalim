@@ -21,7 +21,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $yt = youtube_id($url);
 
         if (!$yt) {
-            flash('error', 'To‘g‘ri YouTube havolasini kiriting.');
+            flash('error', 'Töğri YouTube havolasini kiriting.');
             redirect(base_url('admin/videos.php'));
         }
 
@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'created_at' => date('Y-m-d H:i:s'),
         ];
         save_json('videos.json', $videos);
-        flash('success', 'Video darslik qo‘shildi.');
+        flash('success', 'Video darslik qöşildi.');
         redirect(base_url('admin/videos.php'));
     }
 
@@ -51,7 +51,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $id = $_POST['id'] ?? '';
         $videos = array_values(array_filter($videos, fn($v) => ($v['id'] ?? '') !== $id));
         save_json('videos.json', $videos);
-        flash('success', 'Video o‘chirildi.');
+        flash('success', 'Video öçirildi.');
         redirect(base_url('admin/videos.php'));
     }
 }
@@ -72,14 +72,14 @@ require dirname(__DIR__) . '/includes/header.php';
                 <thead>
                     <tr>
                         <th>Sarlavha</th>
-                        <th>Bo‘lim</th>
+                        <th>Bölim</th>
                         <th>YouTube</th>
                         <th></th>
                     </tr>
                 </thead>
                 <tbody>
                     <?php if (!$videos): ?>
-                        <tr><td colspan="4">Hali video yo‘q.</td></tr>
+                        <tr><td colspan="4">Hali video yöq.</td></tr>
                     <?php endif; ?>
                     <?php foreach ($videos as $v): ?>
                         <?php $yt = $v['youtube_id'] ?? youtube_id($v['url'] ?? ''); ?>
@@ -88,11 +88,11 @@ require dirname(__DIR__) . '/includes/header.php';
                             <td><?= e($sections[$v['section'] ?? ''] ?? ($v['section'] ?? '')) ?></td>
                             <td><code><?= e($yt ?: '') ?></code></td>
                             <td>
-                                <a href="<?= base_url('pages/watch.php?id=' . urlencode($v['id'])) ?>">Ko‘rish</a>
-                                <form method="post" style="display:inline;margin-left:0.5rem" onsubmit="return confirm('O‘chirasizmi?')">
+                                <a href="<?= base_url('pages/watch.php?id=' . urlencode($v['id'])) ?>">Köriş</a>
+                                <form method="post" style="display:inline;margin-left:0.5rem" onsubmit="return confirm('Öçirasizmi?')">
                                     <input type="hidden" name="action" value="delete">
                                     <input type="hidden" name="id" value="<?= e($v['id']) ?>">
-                                    <button class="btn btn-danger btn-sm" type="submit">O‘chirish</button>
+                                    <button class="btn btn-danger btn-sm" type="submit">Öçiriş</button>
                                 </form>
                             </td>
                         </tr>
@@ -101,7 +101,7 @@ require dirname(__DIR__) . '/includes/header.php';
             </table>
         </div>
 
-        <h2 style="font-size:1.1rem">YouTube havolasi qo‘shish</h2>
+        <h2 style="font-size:1.1rem">YouTube havolasi qöşiş</h2>
         <form method="post" style="max-width:640px">
             <input type="hidden" name="action" value="add">
             <div class="form-group">
@@ -109,11 +109,11 @@ require dirname(__DIR__) . '/includes/header.php';
                 <input type="url" name="url" required placeholder="https://www.youtube.com/watch?v=...">
             </div>
             <div class="form-group">
-                <label>Sarlavha (bo‘sh qoldirilsa, YouTube’dan olinadi)</label>
+                <label>Sarlavha (böş qoldirilsa, YouTube’dan olinadi)</label>
                 <input type="text" name="title">
             </div>
             <div class="form-group">
-                <label>Bo‘lim</label>
+                <label>Bölim</label>
                 <select name="section">
                     <?php foreach ($sectionOptions as $key => $label): ?>
                         <option value="<?= e($key) ?>"><?= e($label) ?></option>
@@ -124,7 +124,7 @@ require dirname(__DIR__) . '/includes/header.php';
                 <label>Qisqa tavsif</label>
                 <textarea name="description" rows="3"></textarea>
             </div>
-            <button class="btn btn-primary" type="submit">Qo‘shish</button>
+            <button class="btn btn-primary" type="submit">Qöşiş</button>
         </form>
     </div>
 </div>

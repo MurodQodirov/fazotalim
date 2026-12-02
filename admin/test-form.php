@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if ($title === '' || !$questions) {
-        flash('error', 'Sarlavha va kamida bitta to‘liq savol kerak.');
+        flash('error', 'Sarlavha va kamida bitta töliq savol kerak.');
         redirect(base_url('admin/test-form.php' . ($id ? '?id=' . urlencode($id) : '')));
     }
 
@@ -79,7 +79,7 @@ require dirname(__DIR__) . '/includes/header.php';
     <div class="admin-content">
         <div class="admin-actions">
             <h1 style="margin:0;font-size:1.4rem"><?= $edit ? 'Testni tahrirlash' : 'Yangi test' ?></h1>
-            <a class="btn btn-ghost btn-sm" href="<?= base_url('admin/tests.php') ?>">Ro‘yxat</a>
+            <a class="btn btn-ghost btn-sm" href="<?= base_url('admin/tests.php') ?>">Röyxat</a>
         </div>
 
         <form method="post" id="testForm">
@@ -94,7 +94,7 @@ require dirname(__DIR__) . '/includes/header.php';
             <div class="form-group">
                 <label>Turi</label>
                 <select name="type">
-                    <?php foreach (['topic' => 'Mavzu', 'pretest' => 'Boshlang‘ich', 'posttest' => 'Yakuniy'] as $k => $lab): ?>
+                    <?php foreach (['topic' => 'Mavzu', 'pretest' => 'Boşlanğiç', 'posttest' => 'Yakuniy'] as $k => $lab): ?>
                         <option value="<?= $k ?>" <?= ($edit['type'] ?? 'topic') === $k ? 'selected' : '' ?>><?= e($lab) ?></option>
                     <?php endforeach; ?>
                 </select>
@@ -107,7 +107,7 @@ require dirname(__DIR__) . '/includes/header.php';
             <h2 style="font-size:1.05rem;margin-top:1.5rem">Savollar</h2>
             <div id="questions"></div>
             <p>
-                <button type="button" class="btn btn-ghost btn-sm" id="addQuestion">+ Savol qo‘shish</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="addQuestion">+ Savol qöşiş</button>
             </p>
             <button type="submit" class="btn btn-primary">Saqlash</button>
         </form>
@@ -128,7 +128,7 @@ require dirname(__DIR__) . '/includes/header.php';
             <input type="text" name="questions[IDX][options][]" placeholder="D" style="margin-top:0.35rem">
         </div>
         <div class="form-group">
-            <label>To‘g‘ri javob</label>
+            <label>Töğri javob</label>
             <select name="questions[IDX][correct]">
                 <option value="0">A</option>
                 <option value="1">B</option>

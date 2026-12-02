@@ -1,13 +1,13 @@
 <?php
 /**
- * FazoTa'lim — umumiy yordamchi funksiyalar
+ * FazoTa'lim — umumiy yordamçi funksiyalar
  */
 
 define('ROOT_PATH', dirname(__DIR__));
 define('DATA_PATH', ROOT_PATH . '/data');
 define('UPLOAD_PATH', ROOT_PATH . '/uploads');
 define('SITE_AUTHOR', 'Gulbahor Xojibayeva');
-define('SITE_SUPERVISOR', 'PhD, dotsent Tashimov Nurlan Erpolatovich');
+define('SITE_SUPERVISOR', 'PhD, dotsent Taşimov Nurlan Erpolatovich');
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
@@ -375,7 +375,7 @@ function section_glyph(string $id): string
     $icons = [
         'tasvirlash' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M7 26 L20 20 L33 26 L20 32 Z"/><path d="M7 26 V14 L20 8 V20"/><path d="M33 26 V14 L20 8"/></svg>',
         'nuqta' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="2.6" fill="currentColor" stroke="none"/><path d="M6 20h28M20 6v28" stroke-dasharray="2 2.2"/><path d="M10 12l20 16"/></svg>',
-        'chiziq' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 30 L32 10"/><circle cx="8" cy="30" r="2" fill="currentColor" stroke="none"/><circle cx="32" cy="10" r="2" fill="currentColor" stroke="none"/><path d="M8 30 L8 18 L32 10" opacity=".45"/></svg>',
+        'çiziq' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 30 L32 10"/><circle cx="8" cy="30" r="2" fill="currentColor" stroke="none"/><circle cx="32" cy="10" r="2" fill="currentColor" stroke="none"/><path d="M8 30 L8 18 L32 10" opacity=".45"/></svg>',
         'tekislik' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 28 L18 10 L34 18 L24 32 Z" fill="currentColor" fill-opacity=".12"/><path d="M8 28 L18 10 L34 18 L24 32 Z"/></svg>',
         'epyur' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 22 H34"/><path d="M10 22 V10 H22"/><path d="M10 22 V34 H22"/><circle cx="22" cy="10" r="1.6" fill="currentColor" stroke="none"/><circle cx="22" cy="34" r="1.6" fill="currentColor" stroke="none"/><path d="M22 10v12" stroke-dasharray="1.6 2"/></svg>',
         'egri' => '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 28 C12 8, 18 32, 22 16 S30 8, 33 22"/><circle cx="8" cy="28" r="1.6" fill="currentColor" stroke="none"/></svg>',
